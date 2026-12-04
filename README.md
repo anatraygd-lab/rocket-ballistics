@@ -79,6 +79,19 @@ g++ -std=c++17 -Wall -Wextra -Wpedantic -Wconversion -Wshadow main.cpp -o rocket
 .\rocket_ballistics.exe
 ```
 
+### CMake
+
+```bash
+cmake -S . -B build
+cmake --build build --config Release
+```
+
+Запуск зависит от генератора и конфигурации. Для стандартного одноконфигурационного генератора:
+
+```bash
+./build/rocket_ballistics
+```
+
 ### MSVC (Developer Command Prompt)
 
 ```bat
@@ -136,6 +149,7 @@ rocket_ballistics.exe
 | Файл | Назначение |
 |---|---|
 | `main.cpp` | Исходный код консольного приложения |
+| `CMakeLists.txt` | Конфигурация сборки через CMake |
 | `README.md` | Описание, формула, сборка и примеры |
 | `USER_GUIDE.md` | Руководство оператора |
 | `TECHNICAL_SPECIFICATION.md` | Техническая спецификация по ЕСПД |
