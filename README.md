@@ -138,7 +138,7 @@ rocket_ballistics.exe
 | `main.cpp` | Исходный код консольного приложения |
 | `README.md` | Описание, формула, сборка и примеры |
 | `USER_GUIDE.md` | Руководство оператора |
-| `TECHNICAL_SPECIFICATION.docx` | Техническая спецификация по ЕСПД |
+| `TECHNICAL_SPECIFICATION.md` | Техническая спецификация по ЕСПД |
 | `TEST_CASES.md` | Перечень контрольных тестов |
 | `.gitignore` | Исключения для временных файлов сборки |
 
