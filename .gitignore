@@ -1,0 +1,35 @@
+# Executable files
+*.exe
+*.out
+*.app
+
+# Compiler artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.pdb
+*.ilk
+
+# IDE and editor settings
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.code-workspace
+
+# Build directories
+build/
+cmake-build-*/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Locally built project executable
+/rocket_ballistics
+/rocket_ballistics.exe
